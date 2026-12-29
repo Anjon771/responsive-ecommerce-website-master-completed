@@ -1,66 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carry | One bag, everything in it</title>
+<meta name="description" content="A bag shop page where small things drop into a bag as you scroll, with bags, watches and sound to order.">
+<link rel="icon" href="img/bag.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Carry</a>
+  <nav aria-label="Main"><a href="#make">Pack it</a><a href="#menu">Shop</a><a href="#about">The street</a><a href="#find">Returns</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="sun" aria-hidden="true"></div>
+  <h1><span><i>One bag,</i></span> <span><i>whole day</i></span></h1>
+  <div class="prod"><img src="img/hat.webp" alt="A woman in a brown hat holding a small leopard bag" width="842" height="1304"></div>
+  <div class="say"><p>Bags with room, and the small things that go inside them.</p><a class="btn" href="#menu">Go to the shop</a></div>
+</div></section>
 
-        <!-- ===== BOXICONS ===== -->
-        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><g id="tote"><path d="M196 330C196 170 404 170 404 330" fill="none" stroke="#3d0f1f" stroke-width="16"/><path d="M120 316H480L468 350H132Z" fill="#6b1f35"/></g><g class="thing"><image href="img/shades.webp" x="-105.0" y="-38" width="210" height="76"/></g><g class="thing"><image href="img/phones.webp" x="-75.0" y="-104" width="150" height="209"/></g><g class="thing"><image href="img/buds.webp" x="-55.0" y="-81" width="110" height="163"/></g><g class="thing"><image href="img/wallet.webp" x="-85.0" y="-69" width="170" height="139"/></g><g id="front"><path d="M112 322H488L520 566Q522 590 498 590H102Q78 590 80 566Z" fill="#c93f5c"/><path d="M112 322H488L492 352H108Z" fill="#a92f4a"/><path d="M190 352C190 232 410 232 410 352" fill="none" stroke="#3d0f1f" stroke-width="16" stroke-linecap="round"/><circle cx="190" cy="356" r="14" fill="#ffd9a0"/><circle cx="410" cy="356" r="14" fill="#ffd9a0"/><rect x="232" y="430" width="136" height="60" rx="30" fill="#ffd9a0"/><path d="M262 460h76" stroke="#3d0f1f" stroke-width="8" stroke-linecap="round"/></g></svg></div>
+  <div><h2>Pack it</h2><ol id="steps">
+    <li><h3>Shades first</h3><p>You will need them before you find them.</p></li>
+    <li><h3>Then the music</h3><p>Full size, folded flat. The bus is long.</p></li>
+    <li><h3>Small ones for later</h3><p>They live in the inside pocket with the keys.</p></li>
+    <li><h3>Wallet on top</h3><p>Close the flap. It still looks empty.</p></li>
+  </ol></div>
+</div></div></section>
 
-        <!-- ===== CSS ===== -->
-        <link rel="stylesheet" href="assets/css/styles.css">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Shop</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-        <title>Responsive Ecommerce Website</title>
-    </head>
-    <body>
-        <!--===== HEADER =====-->
-        <header class="l-header">
-            
-        </header>
-
-        <main class="l-main">
-            <!--===== HOME =====-->
-            <section class="home" id="home">
-                
-            </section>
-
-            <!--===== COLLECTION =====-->
-            <section class="collection section">
-                
-            </section>
-
-            <!--===== FEATURED PRODUCTS =====-->
-            <section class="featured section" id="featured">
-                
-            </section>
-
-            <!--===== OFFER =====-->
-            <section class="offer section">
-                
-            </section>
-
-            <!--===== NEW ARRIVALS =====-->
-            <section class="featured section" id="new">
-                
-            </section>
-
-            <!--===== NEWSLETTER =====-->
-            <section class="newsletter section" id="suscribe">
-                
-            </section>
-
-            <!--===== SPONSORS =====-->
-            <section class="sponsors section">
-                
-            </section>
-        </main>
-
-        <!--===== FOOTER =====-->
-        <footer class="footer section">
-            
-        </footer>
-
-        <!--===== MAIN JS =====-->
-        <script src="assets/js/main.js"></script>
-    </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Tried on the street</h2><p class="rise">We carry every bag for a month before we sell it. Rain, stairs, two buses and one dog.</p><p class="rise">If a strap hurts, it goes back to the workshop.</p></div>
+  <div class="pic2 rise"><img src="img/shop.webp" alt="A woman in sunglasses holding shopping bags" width="1100" height="959" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><div class="duo"><img src="img/man.webp" alt="A man with a dark backpack seen from behind" width="391" height="706" loading="lazy"><img src="img/girl.webp" alt="A woman in a winter coat with a blue backpack" width="442" height="786" loading="lazy"></div></div>
+  <div><h2 class="rise">Send it back</h2><p class="rise">Thirty days, any reason. Take your keys out first, please.</p><p class="rise"><a class="btn" href="#menu">Back to the shop</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(31vw,500px)"><span style="--i:0">C</span><span style="--i:1">a</span><span style="--i:2">r</span><span style="--i:3">r</span><span style="--i:4">y</span></p><div class="wrap foot"><p>Check the side pocket.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
